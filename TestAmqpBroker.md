@@ -21,5 +21,5 @@ When "trace" option is specified, the traces will be printed to the console wind
 
 Example (for running tests):
 ```
- TestAmqpBroker.exe amqp://localhost:5672 amqps://localhost:5671 /cert:localhost /creds:guest:guest /trace:frame
+ TestAmqpBroker.exe amqp://localhost:5672 amqps://localhost:5671 ws://localhost:80 /cert:localhost /creds:guest:guest /trace:frame
 ```
