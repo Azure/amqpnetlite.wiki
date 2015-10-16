@@ -18,4 +18,9 @@ We encourage and welcome contributions from the development community. There are
 5. When you are happy with the changes, open a pull request.
 6. Address code review comments, if any, and update your pull request.
 
+## Coding Guidelines
+1. Keep the code base consistent by following the existing conventions (e.g. naming, layout, etc.).
+2. New source files should have the copyright header on the top. Please copy and paste the header from an existing source file. We do not accept code with a different copyright header.
+3. New project output path should be set to "bin\$(Configuration)\$(MSBuildProjectName)\" and intermediate output path should be set to "obj\$(Configuration)\$(MSBuildProjectName)\" (relative to the solution directory).
+
 Thank you for your contribution!
